@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <section id="container">
+
+        <h1>Conversor de Moeda</h1>
+        <div id="caixa">
+            <p>quantia</p>
+            <input type="number" id="input" placeholder="Digite o valor em reais">
+            <select name="original" id="original">
+                <option value="real">Real</option>
+            </select>
+            <img src="img/brasil.png" alt="">
+            <p id="valor_Real">R$ 0,00</p>
+
+            <img src="img/Vector.png" alt="">
+            <img src="img/EUA.png" alt="" id="mudar_bandeira">
+            <p id="moeda_dolar">Dolar</p>
+
+            <p id="valor_Converter">$ 0,00</p>
+            
+            <p>converter para</p>
+            <select name="moedas" id="Bandera">
+                <option value="dolar">Dolar</option>
+                <option value="euro">Euro</option>
+                <option value="libra">Libra</option>
+                <option value="bitcoin">Bitcoin</option>
+            </select>
+            <button id="converter">Converter</button>
+        </div>
+
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
